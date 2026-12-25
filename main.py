@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""Write the Plainly Owed first visit entry."""
+"""Write the Plainly Owed first visit entry.
+
+The Visitor asked for the whole demand letter on the page; the second
+page showed it, and the Visitor stayed at 90 of 100.
+"""
 
 from pathlib import Path
 
